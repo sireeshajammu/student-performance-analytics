@@ -44,3 +44,9 @@ python src/preprocess.py
 python src/train.py
 python dashboard/app.py
 ```
+
+
+## Future Work
+
+- Add LSTM model for time-series click prediction
+- Deploy dashboard on Heroku
